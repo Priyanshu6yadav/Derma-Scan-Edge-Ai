@@ -1,0 +1,10 @@
+.gradle/
+.cache/
+.sdk/
+local.properties
+**/build/
+app/src/main/assets/*.onnx
+app/src/main/assets/deployment_config.json
+app/src/androidTest/assets/
+*.jks
+*.keystore

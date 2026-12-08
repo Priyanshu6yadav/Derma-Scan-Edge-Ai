@@ -1,0 +1,297 @@
+{
+  "purpose": "Attribute failed parity to input bytes vs runtime behavior without changing frozen model.",
+  "records": [
+    {
+      "id": "reference_00",
+      "worst_cell": 23,
+      "masked_tensor_sha256_matches": true,
+      "gray_fill_bits_match": true,
+      "host_masked_logits": [
+        1.2413852214813232,
+        1.3067212104797363,
+        -5.684237480163574,
+        -4.834868907928467,
+        3.0707950592041016,
+        -5.684237480163574
+      ],
+      "phone_masked_logits": [
+        1.2413852,
+        1.3067212,
+        -5.6189013,
+        -4.834869,
+        3.070795,
+        -5.6842375
+      ],
+      "masked_logit_max_abs_error": 0.06533618016357412,
+      "signed_score_max_abs_error": 5.9687431174237915e-06
+    },
+    {
+      "id": "reference_01",
+      "worst_cell": 0,
+      "masked_tensor_sha256_matches": true,
+      "gray_fill_bits_match": true,
+      "host_masked_logits": [
+        -0.5226885080337524,
+        2.678778648376465,
+        -4.116171836853027,
+        -2.4827704429626465,
+        1.5680655241012573,
+        -4.050836086273193
+      ],
+      "phone_masked_logits": [
+        -0.5226885,
+        2.6787786,
+        -4.116172,
+        -2.4827704,
+        1.5680655,
+        -4.050836
+      ],
+      "masked_logit_max_abs_error": 1.6314697237618248e-07,
+      "signed_score_max_abs_error": 1.5445285450610413e-07
+    },
+    {
+      "id": "reference_02",
+      "worst_cell": 9,
+      "masked_tensor_sha256_matches": true,
+      "gray_fill_bits_match": true,
+      "host_masked_logits": [
+        1.3067212104797363,
+        1.698737621307373,
+        -4.573524475097656,
+        0.8493688106536865,
+        -1.5027294158935547,
+        -2.5481064319610596
+      ],
+      "phone_masked_logits": [
+        1.3067212,
+        1.6987376,
+        -4.5735245,
+        0.8493688,
+        -1.5027294,
+        -2.5481064
+      ],
+      "masked_logit_max_abs_error": 3.19610595767017e-08,
+      "signed_score_max_abs_error": 6.859490631061504e-08
+    },
+    {
+      "id": "reference_03",
+      "worst_cell": 48,
+      "masked_tensor_sha256_matches": true,
+      "gray_fill_bits_match": true,
+      "host_masked_logits": [
+        0.0,
+        2.6134424209594727,
+        -3.5934834480285645,
+        -5.684237480163574,
+        1.1760491132736206,
+        -1.3067212104797363
+      ],
+      "phone_masked_logits": [
+        0,
+        2.6134424,
+        -3.5934834,
+        -5.6842375,
+        1.1760491,
+        -1.3067212
+      ],
+      "masked_logit_max_abs_error": 4.8028564236801685e-08,
+      "signed_score_max_abs_error": 1.0473937639421393e-07
+    },
+    {
+      "id": "reference_04",
+      "worst_cell": 2,
+      "masked_tensor_sha256_matches": true,
+      "gray_fill_bits_match": true,
+      "host_masked_logits": [
+        -2.0907540321350098,
+        -3.332139253616333,
+        1.1760491132736206,
+        -0.2613442540168762,
+        -2.4174344539642334,
+        1.3067212104797363
+      ],
+      "phone_masked_logits": [
+        -2.025418,
+        -3.3321393,
+        1.2413852,
+        -0.26134425,
+        -2.4174345,
+        1.3067212
+      ],
+      "masked_logit_max_abs_error": 0.06533608672637947,
+      "signed_score_max_abs_error": 0.015433688157496406
+    },
+    {
+      "id": "reference_05",
+      "worst_cell": 33,
+      "masked_tensor_sha256_matches": true,
+      "gray_fill_bits_match": true,
+      "host_masked_logits": [
+        -6.598942279815674,
+        -2.9401228427886963,
+        3.332139253616333,
+        4.573524475097656,
+        -7.578983306884766,
+        1.5027294158935547
+      ],
+      "phone_masked_logits": [
+        -6.5989423,
+        -2.9401228,
+        3.3321393,
+        4.5735245,
+        -7.5789833,
+        1.4373934
+      ],
+      "masked_logit_max_abs_error": 0.06533601589355476,
+      "signed_score_max_abs_error": 0.0016473690343190572
+    },
+    {
+      "id": "reference_06",
+      "worst_cell": 27,
+      "masked_tensor_sha256_matches": true,
+      "gray_fill_bits_match": true,
+      "host_masked_logits": [
+        -1.698737621307373,
+        -0.4573524594306946,
+        -1.1107131242752075,
+        0.8493688106536865,
+        -1.8294098377227783,
+        -0.5880245566368103
+      ],
+      "phone_masked_logits": [
+        -1.6987376,
+        -0.45735246,
+        -1.1107131,
+        0.8493688,
+        -1.8294098,
+        -0.58802456
+      ],
+      "masked_logit_max_abs_error": 3.772277823443915e-08,
+      "signed_score_max_abs_error": 6.307437105945723e-08
+    },
+    {
+      "id": "reference_07",
+      "worst_cell": 30,
+      "masked_tensor_sha256_matches": true,
+      "gray_fill_bits_match": true,
+      "host_masked_logits": [
+        -1.8294098377227783,
+        -1.5680655241012573,
+        -1.5027294158935547,
+        0.2613442540168762,
+        -1.8294098377227783,
+        0.0
+      ],
+      "phone_masked_logits": [
+        -1.7640737,
+        -1.5680655,
+        -1.5027294,
+        0.26134425,
+        -1.8294098,
+        0
+      ],
+      "masked_logit_max_abs_error": 0.06533613772277835,
+      "signed_score_max_abs_error": 0.0015069160498604184
+    },
+    {
+      "id": "reference_08",
+      "worst_cell": 19,
+      "masked_tensor_sha256_matches": true,
+      "gray_fill_bits_match": true,
+      "host_masked_logits": [
+        -0.7186967134475708,
+        2.0254180431365967,
+        -6.4029340744018555,
+        -0.1306721270084381,
+        1.372057318687439,
+        -4.900204658508301
+      ],
+      "phone_masked_logits": [
+        -0.6533606,
+        2.025418,
+        -6.402934,
+        -0.13067213,
+        1.3067212,
+        -4.9002047
+      ],
+      "masked_logit_max_abs_error": 0.06533611868743905,
+      "signed_score_max_abs_error": 0.010034435465190561
+    },
+    {
+      "id": "reference_09",
+      "worst_cell": 21,
+      "masked_tensor_sha256_matches": true,
+      "gray_fill_bits_match": true,
+      "host_masked_logits": [
+        1.4373934268951416,
+        2.0907540321350098,
+        -3.5934834480285645,
+        -1.960081934928894,
+        0.39201638102531433,
+        -0.8493688106536865
+      ],
+      "phone_masked_logits": [
+        1.4373934,
+        2.090754,
+        -3.5934834,
+        -1.9600819,
+        0.39201638,
+        -0.8493688
+      ],
+      "masked_logit_max_abs_error": 4.8028564236801685e-08,
+      "signed_score_max_abs_error": 8.265624423797746e-08
+    },
+    {
+      "id": "reference_10",
+      "worst_cell": 9,
+      "masked_tensor_sha256_matches": true,
+      "gray_fill_bits_match": true,
+      "host_masked_logits": [
+        -1.5680655241012573,
+        -2.4827704429626465,
+        -2.352098226547241,
+        1.1107131242752075,
+        -2.156090021133423,
+        1.8947458267211914
+      ],
+      "phone_masked_logits": [
+        -1.5680655,
+        -2.4827704,
+        -2.3520982,
+        1.1107131,
+        -2.15609,
+        1.9600819
+      ],
+      "masked_logit_max_abs_error": 0.06533607327880864,
+      "signed_score_max_abs_error": 0.014659770213881873
+    },
+    {
+      "id": "reference_11",
+      "worst_cell": 41,
+      "masked_tensor_sha256_matches": true,
+      "gray_fill_bits_match": true,
+      "host_masked_logits": [
+        -1.372057318687439,
+        -1.4373934268951416,
+        -2.0254180431365967,
+        1.372057318687439,
+        -2.4827704429626465,
+        3.5934834480285645
+      ],
+      "phone_masked_logits": [
+        -1.3720573,
+        -1.4373934,
+        -2.025418,
+        1.3720573,
+        -2.4827704,
+        3.5934834
+      ],
+      "masked_logit_max_abs_error": 4.8028564236801685e-08,
+      "signed_score_max_abs_error": 1.0439049580313053e-07
+    }
+  ],
+  "all_masked_tensors_equal": true,
+  "max_masked_logit_error": 0.06533618016357412,
+  "max_signed_score_error": 0.015433688157496406,
+  "conclusion": "Read per-case evidence. Matching input bytes with different logits isolates runtime execution, not preprocessing; exact operator-level cause requires further investigation."
+}

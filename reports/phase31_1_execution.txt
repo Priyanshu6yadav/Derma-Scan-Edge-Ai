@@ -1,0 +1,135 @@
+Cell 1
+Mobile deployment assets verified
+Model: /Users/priyanshuyadav/DermaScan-Edge-AI/models/final_deployment/exports/dermascan_mixed.onnx
+Configuration: /Users/priyanshuyadav/DermaScan-Edge-AI/models/final_deployment/exports/deployment_config.json
+Size: 4.321063 MB
+SHA256: 6b1e6b5b1bf0fa65f1afbb458393941f00152bdfa55cdf212eece2608f508e50
+
+Cell 2
+
+======================================================================
+ResizeWithPadding
+======================================================================
+class ResizeWithPadding:
+
+    def __init__(self, size):
+        self.size = size
+
+    def __call__(self, image):
+
+        return ImageOps.pad(
+            image,
+            (self.size, self.size),
+            method=Image.Resampling.BILINEAR,
+            color=(128, 128, 128)
+        )
+
+
+======================================================================
+load_edge_input
+======================================================================
+def load_edge_input(path):
+
+    with Image.open(path) as source:
+
+        image = source.convert("RGB")
+
+        tensor = eval_transform(image)
+
+    return np.ascontiguousarray(
+
+        tensor.unsqueeze(0).numpy(),
+
+        dtype=np.float32
+    )
+
+
+======================================================================
+image_quality
+======================================================================
+def image_quality(image):
+
+    image = image.convert("RGB")
+
+    # Standardize scale without introducing padding.
+    w, h = image.size
+    scale = 224 / max(w, h)
+
+    resized = image.resize(
+        (
+            max(3, round(w * scale)),
+            max(3, round(h * scale))
+        ),
+        Image.Resampling.BILINEAR
+    )
+
+    gray = np.asarray(
+        resized.convert("L"),
+        dtype=np.float32
+    )
+
+    tensor = torch.from_numpy(gray)[None, None]
+
+    kernel = torch.tensor([
+        [0., 1., 0.],
+        [1., -4., 1.],
+        [0., 1., 0.]
+    ])[None, None]
+
+    laplacian = F.conv2d(
+        tensor, kernel
+    )
+
+    return {
+        "Sharpness": laplacian.var(
+            unbiased=False
+        ).item(),
+
+        "Brightness": float(gray.mean()),
+
+        "Dark Fraction": float(
+            (gray <= 10).mean()
+        ),
+
+        "Bright Fraction": float(
+            (gray >= 245).mean()
+        )
+    }
+
+
+======================================================================
+onnx_predict
+======================================================================
+def onnx_predict(session, image):
+
+    return session.run(
+
+        ["logits"],
+
+        {"image": image}
+
+    )[0]
+
+RGB conversion; PIL ImageOps.pad BILINEAR; ToTensor; ImageNet normalization; NCHW float32
+No EXIF orientation correction is performed by the Python reference.
+
+Cell 3
+Created 12 reference fixtures (two per class)
+Directory: /Users/priyanshuyadav/DermaScan-Edge-AI/models/final_deployment/exports/android_parity
+Each raw input is 602112 bytes; Android must read little-endian float32 NCHW.
+Model integrity verified. Android inference and preprocessing parity remain pending.
+              id class_name  ...  quality_passed      outcome
+0   reference_00        ACK  ...            True      Flagged
+1   reference_01        ACK  ...            True      Flagged
+2   reference_02        BCC  ...            True      Flagged
+3   reference_03        BCC  ...            True      Flagged
+4   reference_04        MEL  ...            True      Flagged
+5   reference_05        MEL  ...           False   Unresolved
+6   reference_06        NEV  ...            True  Not Flagged
+7   reference_07        NEV  ...           False   Unresolved
+8   reference_08        SCC  ...            True      Flagged
+9   reference_09        SCC  ...            True      Flagged
+10  reference_10        SEK  ...            True  Not Flagged
+11  reference_11        SEK  ...            True  Not Flagged
+
+[12 rows x 6 columns]

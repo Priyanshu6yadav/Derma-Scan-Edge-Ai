@@ -1,0 +1,19 @@
+
+com.dermascan.edge.ParityInstrumentationTest:
+Error in syntheticEncodedImageParity(com.dermascan.edge.ParityInstrumentationTest):
+java.lang.IllegalArgumentException: Wide-gamut input is unverified. Select an sRGB image.
+	at com.dermascan.edge.data.ImageDecoder.decode(ImageDecoder.kt:27)
+	at com.dermascan.edge.ParityInstrumentationTest.syntheticEncodedImageParity(ParityInstrumentationTest.kt:119)
+
+
+Time: 3.089
+There was 1 failure:
+1) syntheticEncodedImageParity(com.dermascan.edge.ParityInstrumentationTest)
+java.lang.IllegalArgumentException: Wide-gamut input is unverified. Select an sRGB image.
+	at com.dermascan.edge.data.ImageDecoder.decode(ImageDecoder.kt:27)
+	at com.dermascan.edge.ParityInstrumentationTest.syntheticEncodedImageParity(ParityInstrumentationTest.kt:119)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+

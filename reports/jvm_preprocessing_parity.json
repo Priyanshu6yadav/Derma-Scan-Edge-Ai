@@ -1,0 +1,259 @@
+{
+  "runtime": "JVM, Kotlin compiler2.2.21",
+  "java_version": "openjdk version \"17.0.20.1\" 2026-08-18",
+  "scope": "raw RGB primitive preprocessing overload and quality; compile-only config shape stub; no Android decode, JSON parse or ONNX inference",
+  "fixture_count": 27,
+  "model_sha256": "6b1e6b5b1bf0fa65f1afbb458393941f00152bdfa55cdf212eece2608f508e50",
+  "config_sha256": "9fefed5228159e1c9a5469a1f21604d90ef97da65907ae41d67aa4498917d9a1",
+  "max_tensor_error": 0.0,
+  "max_sharpness_error": 0.0,
+  "max_brightness_error": 0.0,
+  "max_dark_fraction_error": 0.0,
+  "max_bright_fraction_error": 0.0,
+  "records": [
+    {
+      "id": "reference_00",
+      "max_tensor_error": 0.0,
+      "tensor_differing_elements": 0,
+      "sharpness_abs_error": 0.0,
+      "brightness_abs_error": 0.0,
+      "dark_fraction_abs_error": 0.0,
+      "bright_fraction_abs_error": 0.0
+    },
+    {
+      "id": "reference_01",
+      "max_tensor_error": 0.0,
+      "tensor_differing_elements": 0,
+      "sharpness_abs_error": 0.0,
+      "brightness_abs_error": 0.0,
+      "dark_fraction_abs_error": 0.0,
+      "bright_fraction_abs_error": 0.0
+    },
+    {
+      "id": "reference_02",
+      "max_tensor_error": 0.0,
+      "tensor_differing_elements": 0,
+      "sharpness_abs_error": 0.0,
+      "brightness_abs_error": 0.0,
+      "dark_fraction_abs_error": 0.0,
+      "bright_fraction_abs_error": 0.0
+    },
+    {
+      "id": "reference_03",
+      "max_tensor_error": 0.0,
+      "tensor_differing_elements": 0,
+      "sharpness_abs_error": 0.0,
+      "brightness_abs_error": 0.0,
+      "dark_fraction_abs_error": 0.0,
+      "bright_fraction_abs_error": 0.0
+    },
+    {
+      "id": "reference_04",
+      "max_tensor_error": 0.0,
+      "tensor_differing_elements": 0,
+      "sharpness_abs_error": 0.0,
+      "brightness_abs_error": 0.0,
+      "dark_fraction_abs_error": 0.0,
+      "bright_fraction_abs_error": 0.0
+    },
+    {
+      "id": "reference_05",
+      "max_tensor_error": 0.0,
+      "tensor_differing_elements": 0,
+      "sharpness_abs_error": 0.0,
+      "brightness_abs_error": 0.0,
+      "dark_fraction_abs_error": 0.0,
+      "bright_fraction_abs_error": 0.0
+    },
+    {
+      "id": "reference_06",
+      "max_tensor_error": 0.0,
+      "tensor_differing_elements": 0,
+      "sharpness_abs_error": 0.0,
+      "brightness_abs_error": 0.0,
+      "dark_fraction_abs_error": 0.0,
+      "bright_fraction_abs_error": 0.0
+    },
+    {
+      "id": "reference_07",
+      "max_tensor_error": 0.0,
+      "tensor_differing_elements": 0,
+      "sharpness_abs_error": 0.0,
+      "brightness_abs_error": 0.0,
+      "dark_fraction_abs_error": 0.0,
+      "bright_fraction_abs_error": 0.0
+    },
+    {
+      "id": "reference_08",
+      "max_tensor_error": 0.0,
+      "tensor_differing_elements": 0,
+      "sharpness_abs_error": 0.0,
+      "brightness_abs_error": 0.0,
+      "dark_fraction_abs_error": 0.0,
+      "bright_fraction_abs_error": 0.0
+    },
+    {
+      "id": "reference_09",
+      "max_tensor_error": 0.0,
+      "tensor_differing_elements": 0,
+      "sharpness_abs_error": 0.0,
+      "brightness_abs_error": 0.0,
+      "dark_fraction_abs_error": 0.0,
+      "bright_fraction_abs_error": 0.0
+    },
+    {
+      "id": "reference_10",
+      "max_tensor_error": 0.0,
+      "tensor_differing_elements": 0,
+      "sharpness_abs_error": 0.0,
+      "brightness_abs_error": 0.0,
+      "dark_fraction_abs_error": 0.0,
+      "bright_fraction_abs_error": 0.0
+    },
+    {
+      "id": "reference_11",
+      "max_tensor_error": 0.0,
+      "tensor_differing_elements": 0,
+      "sharpness_abs_error": 0.0,
+      "brightness_abs_error": 0.0,
+      "dark_fraction_abs_error": 0.0,
+      "bright_fraction_abs_error": 0.0
+    },
+    {
+      "id": "portrait",
+      "max_tensor_error": 0.0,
+      "tensor_differing_elements": 0,
+      "sharpness_abs_error": 0.0,
+      "brightness_abs_error": 0.0,
+      "dark_fraction_abs_error": 0.0,
+      "bright_fraction_abs_error": 0.0
+    },
+    {
+      "id": "landscape",
+      "max_tensor_error": 0.0,
+      "tensor_differing_elements": 0,
+      "sharpness_abs_error": 0.0,
+      "brightness_abs_error": 0.0,
+      "dark_fraction_abs_error": 0.0,
+      "bright_fraction_abs_error": 0.0
+    },
+    {
+      "id": "odd_dimensions",
+      "max_tensor_error": 0.0,
+      "tensor_differing_elements": 0,
+      "sharpness_abs_error": 0.0,
+      "brightness_abs_error": 0.0,
+      "dark_fraction_abs_error": 0.0,
+      "bright_fraction_abs_error": 0.0
+    },
+    {
+      "id": "tiny_1x1",
+      "max_tensor_error": 0.0,
+      "tensor_differing_elements": 0,
+      "sharpness_abs_error": 0.0,
+      "brightness_abs_error": 0.0,
+      "dark_fraction_abs_error": 0.0,
+      "bright_fraction_abs_error": 0.0
+    },
+    {
+      "id": "tiny_2x3",
+      "max_tensor_error": 0.0,
+      "tensor_differing_elements": 0,
+      "sharpness_abs_error": 0.0,
+      "brightness_abs_error": 0.0,
+      "dark_fraction_abs_error": 0.0,
+      "bright_fraction_abs_error": 0.0
+    },
+    {
+      "id": "blur",
+      "max_tensor_error": 0.0,
+      "tensor_differing_elements": 0,
+      "sharpness_abs_error": 0.0,
+      "brightness_abs_error": 0.0,
+      "dark_fraction_abs_error": 0.0,
+      "bright_fraction_abs_error": 0.0
+    },
+    {
+      "id": "darkness",
+      "max_tensor_error": 0.0,
+      "tensor_differing_elements": 0,
+      "sharpness_abs_error": 0.0,
+      "brightness_abs_error": 0.0,
+      "dark_fraction_abs_error": 0.0,
+      "bright_fraction_abs_error": 0.0
+    },
+    {
+      "id": "overexposure",
+      "max_tensor_error": 0.0,
+      "tensor_differing_elements": 0,
+      "sharpness_abs_error": 0.0,
+      "brightness_abs_error": 0.0,
+      "dark_fraction_abs_error": 0.0,
+      "bright_fraction_abs_error": 0.0
+    },
+    {
+      "id": "uniform",
+      "max_tensor_error": 0.0,
+      "tensor_differing_elements": 0,
+      "sharpness_abs_error": 0.0,
+      "brightness_abs_error": 0.0,
+      "dark_fraction_abs_error": 0.0,
+      "bright_fraction_abs_error": 0.0
+    },
+    {
+      "id": "intensity_10",
+      "max_tensor_error": 0.0,
+      "tensor_differing_elements": 0,
+      "sharpness_abs_error": 0.0,
+      "brightness_abs_error": 0.0,
+      "dark_fraction_abs_error": 0.0,
+      "bright_fraction_abs_error": 0.0
+    },
+    {
+      "id": "intensity_11",
+      "max_tensor_error": 0.0,
+      "tensor_differing_elements": 0,
+      "sharpness_abs_error": 0.0,
+      "brightness_abs_error": 0.0,
+      "dark_fraction_abs_error": 0.0,
+      "bright_fraction_abs_error": 0.0
+    },
+    {
+      "id": "intensity_244",
+      "max_tensor_error": 0.0,
+      "tensor_differing_elements": 0,
+      "sharpness_abs_error": 0.0,
+      "brightness_abs_error": 0.0,
+      "dark_fraction_abs_error": 0.0,
+      "bright_fraction_abs_error": 0.0
+    },
+    {
+      "id": "intensity_245",
+      "max_tensor_error": 0.0,
+      "tensor_differing_elements": 0,
+      "sharpness_abs_error": 0.0,
+      "brightness_abs_error": 0.0,
+      "dark_fraction_abs_error": 0.0,
+      "bright_fraction_abs_error": 0.0
+    },
+    {
+      "id": "unsupported_document",
+      "max_tensor_error": 0.0,
+      "tensor_differing_elements": 0,
+      "sharpness_abs_error": 0.0,
+      "brightness_abs_error": 0.0,
+      "dark_fraction_abs_error": 0.0,
+      "bright_fraction_abs_error": 0.0
+    },
+    {
+      "id": "exif_rotation_6",
+      "max_tensor_error": 0.0,
+      "tensor_differing_elements": 0,
+      "sharpness_abs_error": 0.0,
+      "brightness_abs_error": 0.0,
+      "dark_fraction_abs_error": 0.0,
+      "bright_fraction_abs_error": 0.0
+    }
+  ],
+  "passed": true
+}

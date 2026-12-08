@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-08",
+  "assets": {
+    "models/final_deployment/dermascan_final_best.pth": {
+      "bytes": 6229961,
+      "sha256": "9ab90b6a1bd87fc44bedd6e2207fc56fb1fb1635743cb5f3253c9a4d8f210239"
+    },
+    "models/final_deployment/exports/dermascan_mixed.onnx": {
+      "bytes": 4321063,
+      "sha256": "6b1e6b5b1bf0fa65f1afbb458393941f00152bdfa55cdf212eece2608f508e50"
+    },
+    "models/final_deployment/exports/dermascan_fp32.onnx": {
+      "bytes": 6380354,
+      "sha256": "673143f6f53f2204fb34240764645fcf6854399bead6041252060ea9e42f2f76"
+    },
+    "models/final_deployment/exports/dermascan_preprocessed.onnx": {
+      "bytes": 6106378,
+      "sha256": "265c8c709dba5342c4245c197efbf3aff98fda6ae43378ebf4cb8e97df732c60"
+    },
+    "models/final_deployment/exports/deployment_config.json": {
+      "bytes": 1868,
+      "sha256": "9fefed5228159e1c9a5469a1f21604d90ef97da65907ae41d67aa4498917d9a1"
+    }
+  },
+  "frozen_assets_changed": false,
+  "note": "Read-only hashes; no model re-export, training, or threshold tuning performed."
+}

@@ -1,0 +1,222 @@
+{
+  "passed": true,
+  "records": [
+    {
+      "id": "reference_00",
+      "rgb_max_abs": 0,
+      "tensor_max_abs": 0,
+      "logit_max_abs": 0,
+      "probability_max_abs": 4.019944210842397E-9,
+      "passed": true
+    },
+    {
+      "id": "reference_01",
+      "rgb_max_abs": 0,
+      "tensor_max_abs": 0,
+      "logit_max_abs": 0,
+      "probability_max_abs": 8.606883550310584E-8,
+      "passed": true
+    },
+    {
+      "id": "reference_02",
+      "rgb_max_abs": 0,
+      "tensor_max_abs": 0,
+      "logit_max_abs": 0,
+      "probability_max_abs": 2.2184021508664387E-8,
+      "passed": true
+    },
+    {
+      "id": "reference_03",
+      "rgb_max_abs": 0,
+      "tensor_max_abs": 0,
+      "logit_max_abs": 0,
+      "probability_max_abs": 1.3635248818921752E-8,
+      "passed": true
+    },
+    {
+      "id": "reference_04",
+      "rgb_max_abs": 0,
+      "tensor_max_abs": 0,
+      "logit_max_abs": 0,
+      "probability_max_abs": 2.3606548604782063E-8,
+      "passed": true
+    },
+    {
+      "id": "reference_05",
+      "rgb_max_abs": 0,
+      "tensor_max_abs": 0,
+      "logit_max_abs": 0,
+      "probability_max_abs": 3.432496742394875E-8,
+      "passed": true
+    },
+    {
+      "id": "reference_06",
+      "rgb_max_abs": 0,
+      "tensor_max_abs": 0,
+      "logit_max_abs": 0,
+      "probability_max_abs": 1.8548288571729188E-8,
+      "passed": true
+    },
+    {
+      "id": "reference_07",
+      "rgb_max_abs": 0,
+      "tensor_max_abs": 0,
+      "logit_max_abs": 0,
+      "probability_max_abs": 2.7589343476464023E-8,
+      "passed": true
+    },
+    {
+      "id": "reference_08",
+      "rgb_max_abs": 0,
+      "tensor_max_abs": 0,
+      "logit_max_abs": 0,
+      "probability_max_abs": 4.4075226135475987E-8,
+      "passed": true
+    },
+    {
+      "id": "reference_09",
+      "rgb_max_abs": 0,
+      "tensor_max_abs": 0,
+      "logit_max_abs": 0,
+      "probability_max_abs": 1.632029683618086E-8,
+      "passed": true
+    },
+    {
+      "id": "reference_10",
+      "rgb_max_abs": 0,
+      "tensor_max_abs": 0,
+      "logit_max_abs": 0,
+      "probability_max_abs": 1.4188342944976284E-8,
+      "passed": true
+    },
+    {
+      "id": "reference_11",
+      "rgb_max_abs": 0,
+      "tensor_max_abs": 0,
+      "logit_max_abs": 0,
+      "probability_max_abs": 5.1448972526735304E-8,
+      "passed": true
+    },
+    {
+      "id": "portrait",
+      "rgb_max_abs": 0,
+      "tensor_max_abs": 0,
+      "logit_max_abs": 0,
+      "probability_max_abs": 1.1554333789742799E-7,
+      "passed": true
+    },
+    {
+      "id": "landscape",
+      "rgb_max_abs": 0,
+      "tensor_max_abs": 0,
+      "logit_max_abs": 0,
+      "probability_max_abs": 7.602210416735034E-9,
+      "passed": true
+    },
+    {
+      "id": "odd_dimensions",
+      "rgb_max_abs": 0,
+      "tensor_max_abs": 0,
+      "logit_max_abs": 0,
+      "probability_max_abs": 8.245803284623321E-8,
+      "passed": true
+    },
+    {
+      "id": "tiny_1x1",
+      "rgb_max_abs": 0,
+      "tensor_max_abs": 0,
+      "logit_max_abs": 0,
+      "probability_max_abs": 2.2224883655663774E-8,
+      "passed": true
+    },
+    {
+      "id": "tiny_2x3",
+      "rgb_max_abs": 0,
+      "tensor_max_abs": 0,
+      "logit_max_abs": 0,
+      "probability_max_abs": 8.795154854412957E-9,
+      "passed": true
+    },
+    {
+      "id": "blur",
+      "rgb_max_abs": 0,
+      "tensor_max_abs": 0,
+      "logit_max_abs": 0,
+      "probability_max_abs": 4.6242447815370014E-8,
+      "passed": true
+    },
+    {
+      "id": "darkness",
+      "rgb_max_abs": 0,
+      "tensor_max_abs": 0,
+      "logit_max_abs": 0,
+      "probability_max_abs": 1.5402972508571366E-8,
+      "passed": true
+    },
+    {
+      "id": "overexposure",
+      "rgb_max_abs": 0,
+      "tensor_max_abs": 0,
+      "logit_max_abs": 0,
+      "probability_max_abs": 1.128629956159699E-8,
+      "passed": true
+    },
+    {
+      "id": "uniform",
+      "rgb_max_abs": 0,
+      "tensor_max_abs": 0,
+      "logit_max_abs": 0,
+      "probability_max_abs": 2.2224883655663774E-8,
+      "passed": true
+    },
+    {
+      "id": "intensity_10",
+      "rgb_max_abs": 0,
+      "tensor_max_abs": 0,
+      "logit_max_abs": 0,
+      "probability_max_abs": 3.489999977901448E-8,
+      "passed": true
+    },
+    {
+      "id": "intensity_11",
+      "rgb_max_abs": 0,
+      "tensor_max_abs": 0,
+      "logit_max_abs": 0,
+      "probability_max_abs": 3.489999977901448E-8,
+      "passed": true
+    },
+    {
+      "id": "intensity_244",
+      "rgb_max_abs": 0,
+      "tensor_max_abs": 0,
+      "logit_max_abs": 0,
+      "probability_max_abs": 1.1941346939048358E-8,
+      "passed": true
+    },
+    {
+      "id": "intensity_245",
+      "rgb_max_abs": 0,
+      "tensor_max_abs": 0,
+      "logit_max_abs": 0,
+      "probability_max_abs": 1.1941346939048358E-8,
+      "passed": true
+    },
+    {
+      "id": "unsupported_document",
+      "rgb_max_abs": 0,
+      "tensor_max_abs": 0,
+      "logit_max_abs": 0,
+      "probability_max_abs": 1.2408071986547142E-8,
+      "passed": true
+    },
+    {
+      "id": "exif_rotation_6",
+      "rgb_max_abs": 0,
+      "tensor_max_abs": 0,
+      "logit_max_abs": 0,
+      "probability_max_abs": 2.055174275206184E-8,
+      "passed": true
+    }
+  ],
+  "exif_policy": "ignore to preserve frozen Python"
+}

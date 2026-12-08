@@ -1,0 +1,10 @@
+# Versions observed in the existing project environment on 2026-12-08.
+# Do not reinstall into the research environment unnecessarily.
+numpy==2.5.5
+pandas==3.1.2
+Pillow==13.0.0
+scipy==1.18.1
+torch==2.15.0
+torchvision==0.29.2
+onnx==1.23.2
+onnxruntime==1.32.0

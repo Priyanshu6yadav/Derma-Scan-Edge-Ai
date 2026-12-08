@@ -1,0 +1,39 @@
+
+com.dermascan.edge.explanation.OcclusionParityInstrumentationTest:
+Error in frozenOcclusionMatchesPythonDevelopmentReferences(com.dermascan.edge.explanation.OcclusionParityInstrumentationTest):
+java.lang.AssertionError: Occlusion reference mismatch; inspect recorded masked input hashes/logits without weakening tolerance.
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.dermascan.edge.explanation.OcclusionParityInstrumentationTest$frozenOcclusionMatchesPythonDevelopmentReferences$1.invokeSuspend(OcclusionParityInstrumentationTest.kt:86)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+	at kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:263)
+	at kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:94)
+	at kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking(Builders.kt:70)
+	at kotlinx.coroutines.BuildersKt.runBlocking(dex-id-570d0c191f2025bacdba5813c22ce43ccd883d38-61122:1)
+	at kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking$default(Builders.kt:48)
+	at kotlinx.coroutines.BuildersKt.runBlocking$default(dex-id-570d0c191f2025bacdba5813c22ce43ccd883d38-61123:1)
+	at com.dermascan.edge.explanation.OcclusionParityInstrumentationTest.frozenOcclusionMatchesPythonDevelopmentReferences(OcclusionParityInstrumentationTest.kt:23)
+
+
+Time: 10.197
+There was 1 failure:
+1) frozenOcclusionMatchesPythonDevelopmentReferences(com.dermascan.edge.explanation.OcclusionParityInstrumentationTest)
+java.lang.AssertionError: Occlusion reference mismatch; inspect recorded masked input hashes/logits without weakening tolerance.
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.dermascan.edge.explanation.OcclusionParityInstrumentationTest$frozenOcclusionMatchesPythonDevelopmentReferences$1.invokeSuspend(OcclusionParityInstrumentationTest.kt:86)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+	at kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:263)
+	at kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:94)
+	at kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking(Builders.kt:70)
+	at kotlinx.coroutines.BuildersKt.runBlocking(dex-id-570d0c191f2025bacdba5813c22ce43ccd883d38-61122:1)
+	at kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking$default(Builders.kt:48)
+	at kotlinx.coroutines.BuildersKt.runBlocking$default(dex-id-570d0c191f2025bacdba5813c22ce43ccd883d38-61123:1)
+	at com.dermascan.edge.explanation.OcclusionParityInstrumentationTest.frozenOcclusionMatchesPythonDevelopmentReferences(OcclusionParityInstrumentationTest.kt:23)
+
+FAILURES!!!
+Tests run: 1,  Failures: 1
+
+

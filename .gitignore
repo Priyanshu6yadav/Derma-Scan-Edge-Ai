@@ -1,0 +1,18 @@
+# Local research inputs and derived patient data must not be published by default.
+/.venv/
+/data/
+/models/
+/results/
+/reports/local/
+/notebooks/03_data_preprocessing.ipynb
+/notebooks/04_baseline_training.ipynb
+android/.gradle/
+android/.local-sdk/
+android/local.properties
+android/**/build/
+android/app/src/main/assets/*.onnx
+android/app/src/main/assets/deployment_config.json
+android/app/src/androidTest/assets/private_parity/
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,201 @@
+{
+  "passed": true,
+  "records": [
+    {
+      "id": "reference_00",
+      "logit_max_abs": 0,
+      "probability_max_abs": 4.019944210842397E-9,
+      "tensor_max_abs": 0,
+      "outcome": "Flagged"
+    },
+    {
+      "id": "reference_01",
+      "logit_max_abs": 0,
+      "probability_max_abs": 8.606883550310584E-8,
+      "tensor_max_abs": 0,
+      "outcome": "Flagged"
+    },
+    {
+      "id": "reference_02",
+      "logit_max_abs": 0,
+      "probability_max_abs": 2.2184021508664387E-8,
+      "tensor_max_abs": 0,
+      "outcome": "Flagged"
+    },
+    {
+      "id": "reference_03",
+      "logit_max_abs": 0,
+      "probability_max_abs": 1.3635248818921752E-8,
+      "tensor_max_abs": 0,
+      "outcome": "Flagged"
+    },
+    {
+      "id": "reference_04",
+      "logit_max_abs": 0,
+      "probability_max_abs": 2.3606548604782063E-8,
+      "tensor_max_abs": 0,
+      "outcome": "Flagged"
+    },
+    {
+      "id": "reference_05",
+      "logit_max_abs": 0,
+      "probability_max_abs": 3.432496742394875E-8,
+      "tensor_max_abs": 0,
+      "outcome": "Unresolved"
+    },
+    {
+      "id": "reference_06",
+      "logit_max_abs": 0,
+      "probability_max_abs": 1.8548288571729188E-8,
+      "tensor_max_abs": 0,
+      "outcome": "Not Flagged"
+    },
+    {
+      "id": "reference_07",
+      "logit_max_abs": 0,
+      "probability_max_abs": 2.7589343476464023E-8,
+      "tensor_max_abs": 0,
+      "outcome": "Unresolved"
+    },
+    {
+      "id": "reference_08",
+      "logit_max_abs": 0,
+      "probability_max_abs": 4.4075226135475987E-8,
+      "tensor_max_abs": 0,
+      "outcome": "Flagged"
+    },
+    {
+      "id": "reference_09",
+      "logit_max_abs": 0,
+      "probability_max_abs": 1.632029683618086E-8,
+      "tensor_max_abs": 0,
+      "outcome": "Flagged"
+    },
+    {
+      "id": "reference_10",
+      "logit_max_abs": 0,
+      "probability_max_abs": 1.4188342944976284E-8,
+      "tensor_max_abs": 0,
+      "outcome": "Not Flagged"
+    },
+    {
+      "id": "reference_11",
+      "logit_max_abs": 0,
+      "probability_max_abs": 5.1448972526735304E-8,
+      "tensor_max_abs": 0,
+      "outcome": "Not Flagged"
+    },
+    {
+      "id": "portrait",
+      "logit_max_abs": 0,
+      "probability_max_abs": 1.1554333789742799E-7,
+      "tensor_max_abs": 0,
+      "outcome": "Unresolved"
+    },
+    {
+      "id": "landscape",
+      "logit_max_abs": 0,
+      "probability_max_abs": 7.602210416735034E-9,
+      "tensor_max_abs": 0,
+      "outcome": "Unresolved"
+    },
+    {
+      "id": "odd_dimensions",
+      "logit_max_abs": 0,
+      "probability_max_abs": 8.245803284623321E-8,
+      "tensor_max_abs": 0,
+      "outcome": "Unresolved"
+    },
+    {
+      "id": "tiny_1x1",
+      "logit_max_abs": 0,
+      "probability_max_abs": 2.2224883655663774E-8,
+      "tensor_max_abs": 0,
+      "outcome": "Unresolved"
+    },
+    {
+      "id": "tiny_2x3",
+      "logit_max_abs": 0,
+      "probability_max_abs": 8.795154854412957E-9,
+      "tensor_max_abs": 0,
+      "outcome": "Unresolved"
+    },
+    {
+      "id": "blur",
+      "logit_max_abs": 0,
+      "probability_max_abs": 4.6242447815370014E-8,
+      "tensor_max_abs": 0,
+      "outcome": "Unresolved"
+    },
+    {
+      "id": "darkness",
+      "logit_max_abs": 0,
+      "probability_max_abs": 1.5402972508571366E-8,
+      "tensor_max_abs": 0,
+      "outcome": "Unresolved"
+    },
+    {
+      "id": "overexposure",
+      "logit_max_abs": 0,
+      "probability_max_abs": 1.128629956159699E-8,
+      "tensor_max_abs": 0,
+      "outcome": "Unresolved"
+    },
+    {
+      "id": "uniform",
+      "logit_max_abs": 0,
+      "probability_max_abs": 2.2224883655663774E-8,
+      "tensor_max_abs": 0,
+      "outcome": "Unresolved"
+    },
+    {
+      "id": "intensity_10",
+      "logit_max_abs": 0,
+      "probability_max_abs": 3.489999977901448E-8,
+      "tensor_max_abs": 0,
+      "outcome": "Unresolved"
+    },
+    {
+      "id": "intensity_11",
+      "logit_max_abs": 0,
+      "probability_max_abs": 3.489999977901448E-8,
+      "tensor_max_abs": 0,
+      "outcome": "Unresolved"
+    },
+    {
+      "id": "intensity_244",
+      "logit_max_abs": 0,
+      "probability_max_abs": 1.1941346939048358E-8,
+      "tensor_max_abs": 0,
+      "outcome": "Unresolved"
+    },
+    {
+      "id": "intensity_245",
+      "logit_max_abs": 0,
+      "probability_max_abs": 1.1941346939048358E-8,
+      "tensor_max_abs": 0,
+      "outcome": "Unresolved"
+    },
+    {
+      "id": "unsupported_document",
+      "logit_max_abs": 0,
+      "probability_max_abs": 1.2408071986547142E-8,
+      "tensor_max_abs": 0,
+      "outcome": "Unresolved"
+    },
+    {
+      "id": "exif_rotation_6",
+      "logit_max_abs": 0,
+      "probability_max_abs": 2.055174275206184E-8,
+      "tensor_max_abs": 0,
+      "outcome": "Unresolved"
+    }
+  ],
+  "model_sha256": "6b1e6b5b1bf0fa65f1afbb458393941f00152bdfa55cdf212eece2608f508e50",
+  "max_logit_error": 0,
+  "max_probability_error": 1.1554333789742799E-7,
+  "runtime": "1.32.0",
+  "provider": "CPUExecutionProvider",
+  "device": "26022PCACI",
+  "android": "16"
+}

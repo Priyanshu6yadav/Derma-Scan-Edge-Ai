@@ -1,0 +1,37 @@
+{
+  "records": [
+    {
+      "id": "reference_00",
+      "max_signed_score_error": 5.9687431174237915E-6,
+      "elapsed_ms": 794.032187,
+      "calls": 50
+    },
+    {
+      "id": "reference_01",
+      "max_signed_score_error": 1.5445285450610413E-7,
+      "elapsed_ms": 732.00427,
+      "calls": 50
+    },
+    {
+      "id": "reference_02",
+      "max_signed_score_error": 6.859490631061504E-8,
+      "elapsed_ms": 739.557031,
+      "calls": 50
+    },
+    {
+      "id": "reference_03",
+      "max_signed_score_error": 1.0473937639421393E-7,
+      "elapsed_ms": 737.619426,
+      "calls": 50
+    },
+    {
+      "id": "reference_04",
+      "max_signed_score_error": 0.015433688157496406,
+      "elapsed_ms": 735.204218,
+      "calls": 50
+    }
+  ],
+  "device": "26022PCACI",
+  "runtime": "1.32.0",
+  "max_signed_score_error": 0.015433688157496406
+}

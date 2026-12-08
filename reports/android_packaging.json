@@ -1,0 +1,37 @@
+{
+  "before": {
+    "bytes": 99227505,
+    "sha256": "8ed5149e9a3bc0165dffc4cf34b317bbd39fd851cd625da879b6eb15d26a7cea",
+    "abis": [
+      "arm64-v8a",
+      "x86_64"
+    ]
+  },
+  "after": {
+    "bytes": 54045608,
+    "sha256": "3c76a2ea079ef2fd4d3c5e64688cb4e603afc746a898bfeb49090374a0bbc51c",
+    "abis": [
+      "arm64-v8a"
+    ],
+    "frozen_model_checksum_verified": true,
+    "private_tensor_fixtures_absent": true
+  },
+  "intermediate_arm64": {
+    "bytes": 54040011,
+    "sha256": "db406b7414337088aae38ad815bfd71def6fab445fdebdc58dd13ce7b078a050",
+    "abis": [
+      "arm64-v8a"
+    ],
+    "frozen_model_checksum_verified": true,
+    "private_tensor_fixtures_absent": true
+  },
+  "camera_lifecycle_final": {
+    "bytes": 54102755,
+    "sha256": "047b7db6e1423b6b93a44df13f92ac939643e84650e04090094828a4e26c9563",
+    "abis": [
+      "arm64-v8a"
+    ],
+    "frozen_model_checksum_verified": true,
+    "private_tensor_fixtures_absent": true
+  }
+}

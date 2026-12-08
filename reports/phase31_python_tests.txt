@@ -1,0 +1,16 @@
+test_occlusion_localizes_a_known_predictor_and_does_not_mutate_input (test_attribution.AttributionTests.test_occlusion_localizes_a_known_predictor_and_does_not_mutate_input) ... ok
+test_exif_is_deliberately_not_transposed (test_reference.FrozenReferenceTests.test_exif_is_deliberately_not_transposed) ... ok
+test_fixtures_byte_order_hashes_inference_and_decisions (test_reference.FrozenReferenceTests.test_fixtures_byte_order_hashes_inference_and_decisions) ... ok
+test_invalid_inputs_fail_explicitly (test_reference.FrozenReferenceTests.test_invalid_inputs_fail_explicitly) ... ok
+test_model_integrity_and_contract (test_reference.FrozenReferenceTests.test_model_integrity_and_contract) ... ok
+test_preserves_previous_twelve_fixtures (test_reference.FrozenReferenceTests.test_preserves_previous_twelve_fixtures) ... ok
+test_quality_nonfinite_is_unresolved (test_reference.FrozenReferenceTests.test_quality_nonfinite_is_unresolved) ... ok
+test_reference_matches_original_notebook_preprocessing_and_quality (test_reference.FrozenReferenceTests.test_reference_matches_original_notebook_preprocessing_and_quality) ... ok
+test_softmax_is_stable_for_large_logits (test_reference.FrozenReferenceTests.test_softmax_is_stable_for_large_logits) ... ok
+test_threshold_boundaries_are_inclusive (test_reference.FrozenReferenceTests.test_threshold_boundaries_are_inclusive) ... ok
+test_two_images_per_class_and_validation_membership (test_reference.FrozenReferenceTests.test_two_images_per_class_and_validation_membership) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.682s
+
+OK
